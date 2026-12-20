@@ -3,18 +3,25 @@
 <div align="center">
 
 # Hola, soy David 👋
-### Desarrollador en formación · Python · Homelab · Automatización
+### Aprendiz de IT y ciberseguridad · Python · Redes · Homelab
 
 </div>
 
-Estoy aprendiendo y construyendo en público: Python, aplicaciones web, y mi propio laboratorio doméstico con servidores, redes y automatizaciones.
+Estoy aprendiendo y construyendo en público: ciberseguridad, redes, Python y mi propio laboratorio doméstico con servidores y automatizaciones. Objetivo: construir una base sólida para trabajar en ciberseguridad.
 
 > 🚀 Siempre con un proyecto entre manos: me gusta automatizar lo repetitivo y entender cómo funcionan las cosas por dentro.
+
+## Certificaciones
+
+- 🛡️ **TryHackMe — Cyber Security 101** (ruta de aprendizaje, 45 h) · dic 2026
+- 🌐 **Cisco — Dispositivos de Red y Configuración Inicial** · nov 2026
+- 🔐 **Cisco — Introduction to Cybersecurity**
 
 ## Encuéntrame en
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David_Camacho-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/david-alejandro-camacho-moreno-852a90201/)
 [![Instagram](https://img.shields.io/badge/Instagram-@david__cot-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=101010)](https://www.instagram.com/david_cot)
+[![X](https://img.shields.io/badge/X-@DavidCotPowers-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=101010)](https://x.com/DavidCotPowers)
 [![Email](https://img.shields.io/badge/Email-warpwatch08@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:warpwatch08@gmail.com)
 
 ## Proyectos destacados
